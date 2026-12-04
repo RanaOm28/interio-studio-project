@@ -25,22 +25,34 @@ function Navbar() {
         </div>
 
         {/* Desktop Navigation */}
-        <div className="hidden md:flex items-center gap-8 text-sm">
+        <div className="hidden md:flex items-center gap-5 text-sm">
 
           <a href="#home" className="hover:text-[#D8B98E]">
             Home
           </a>
 
+          <span className="text-white/40">|</span>
+
+          <a href="#about" className="hover:text-[#D8B98E]">
+            About
+          </a>
+
+          <span className="text-white/40">|</span>
+
           <a href="#services" className="hover:text-[#D8B98E]">
             Services
           </a>
 
-          <a href="#reviews" className="hover:text-[#D8B98E]">
-            Reviews
+          <span className="text-white/40">|</span>
+
+          <a href="#process" className="hover:text-[#D8B98E]">
+            Projects
           </a>
 
-            <a href="#about" className="hover:text-[#D8B98E]">
-            About
+          <span className="text-white/40">|</span>
+
+          <a href="#reviews" className="hover:text-[#D8B98E]">
+            Reviews
           </a>
 
         </div>
@@ -82,16 +94,20 @@ function Navbar() {
             Home
           </a>
 
+          <a href="#about" onClick={closeMenu}>
+            About
+          </a>
+
           <a href="#services" onClick={closeMenu}>
             Services
           </a>
 
-          <a href="#reviews" onClick={closeMenu}>
-            Reviews
+          <a href="#process" onClick={closeMenu}>
+            Projects
           </a>
 
-          <a href="#about" onClick={closeMenu}>
-            About
+          <a href="#reviews" onClick={closeMenu}>
+            Reviews
           </a>
 
           <a

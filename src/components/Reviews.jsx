@@ -2,59 +2,50 @@ import { useState } from 'react'
 import { Star, ChevronLeft, ChevronRight, Quote } from 'lucide-react'
 
 const reviews = [
-  {
+    {
     id: 1,
-    name: 'Priya Sharma',
-    role: 'Homeowner',
-    image: '/images/customer-1.jpg',
-    rating: 5,
-    review:
-      'Interio completely transformed our home. The design, attention to detail, and overall experience were amazing. Every corner looks beautiful!'
-  },
-  {
-    id: 2,
-    name: 'Harshal Badgujar',
-    role: 'Business Owner',
-    image: '/images/customer-2.png',
-    rating: 4,
-    review:
-      'I loved how the team understood my requirements. They created a modern and comfortable space that perfectly matches my personality.'
-  },
-  {
-    id: 3,
     name: 'Rana Om',
     role: 'Apartment Owner',
     image: '/images/customer-3.png',
     rating: 5,
     review:
-      'Excellent service and beautiful execution. The team was professional, creative, and supportive throughout the entire project.'
+      'The team transformed my apartment with a calm, modern style. Every detail feels intentional, and the final result is even better than I imagined.'
   },
   {
-    id: 4,
+    id: 2,
+    name: 'Harshal Badgujar',
+    role: 'Office Owner',
+    image: '/images/customer-2.png',
+    rating: 4,
+    review:
+      'Interio created a productive and welcoming workspace for my team. The layout is smart, the finishes are premium, and the whole process stayed on schedule.'
+  },
+  {
+    id: 3,
     name: 'Aarti Patel',
-    role: 'Homeowner',
+    role: 'Living Room Client',
     image: '/images/customer-4.jpg',
     rating: 5,
     review:
-      'From planning to completion, everything was handled perfectly. Our living room now feels elegant, warm, and welcoming.'
+      'From planning to completion, everything was handled perfectly. Our living room now feels elegant, warm, and wonderfully welcoming.'
   },
   {
-    id: 5,
-    name: 'Parth Maheshwari',
-    role: 'Homeowner',
-    image: '/images/customer-5.png',
-    rating: 4,
-    review:
-      'From planning to completion, everything was handled perfectly. Our living room now feels elegant, warm, and welcoming.'
-  },
-  {
-    id: 6,
+    id: 4,
     name: 'Manthan Prajapati',
-    role: 'Homeowner',
-    image: '/images/customer-5.jpg',
+    role: 'Villa Owner',
+    image: '/images/customer-5.png',
     rating: 5,
     review:
-      'From planning to completion, everything was handled perfectly. Our living room now feels elegant, warm, and welcoming.'
+      'The team understood our lifestyle and designed a villa that feels both luxurious and comfortable. We especially love the beautiful lighting and open-plan spaces.'
+  },
+   {
+    id: 5,
+    name: 'Priya Sharma',
+    role: 'Bedroom Renovation Client',
+    image: '/images/customer-1.png',
+    rating: 5,
+    review:
+      'Interio completely transformed our home. Their thoughtful design, attention to detail, and seamless service made every corner feel personal and beautifully finished.'
   }
 ]
 
