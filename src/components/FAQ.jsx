@@ -32,7 +32,6 @@ const faqs = [
 function FAQ() {
   const [openIndex, setOpenIndex] = useState(0)
 
-  
   return (
     <section
       id="faq"
